@@ -3,10 +3,10 @@ import { motion } from 'framer-motion';
 import { SKILLS_DATA } from '../constants';
 
 const categories = [
-  { id: 'automation', label: 'QA Automation' },
-  { id: 'backend', label: 'Backend Dev' },
+  { id: 'automation', label: 'Testing Excellence' },
+  { id: 'backend', label: 'Backend Development' },
   { id: 'languages', label: 'Languages' },
-  { id: 'tools', label: 'DevOps & Tools' },
+  { id: 'tools', label: 'AI, Infra & Tools' },
 ];
 
 const SkillsCloud: React.FC = () => {
@@ -20,7 +20,7 @@ const SkillsCloud: React.FC = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-textMain">Technical Arsenal</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-textMain">Knowledge Domains</h2>
           <div className="w-20 h-1 bg-primary mx-auto rounded-full" />
         </motion.div>
 

@@ -3,11 +3,11 @@ import { Linkedin, Github, Mail, Phone, MapPin } from 'lucide-react';
 
 export const PERSONAL_INFO = {
   name: "Umer Shahzad Dar",
-  title: "Senior Tester Automation & Backend Developer",
+  title: "Senior Tester Automation",
   location: "Milan, Italy",
   email: "umersd1998@gmail.com",
   phone: "+39 3427240153",
-  summary: "Test Automation Engineer with over 6 years of experience designing scalable QA frameworks. Currently expanding backend development skills with Node.js and TypeScript. Specialized in defining QA strategies, end-to-end testing, and CI/CD integration."
+  summary: "Results-oriented Test Automation Engineer with over 6 years of experience building scalable QA frameworks for fast-paced startups. I define QA strategy from scratch, implement end-to-end, backend, load, and chaos testing, and integrate automation into CI/CD while advancing backend development in Node.js and TypeScript."
 };
 
 export const EXPERIENCE_DATA: ExperienceItem[] = [
@@ -17,12 +17,12 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     company: 'Subbyx',
     location: 'Milan',
     period: 'Dec 2025 – Present',
-    description: 'Leading automation efforts while actively contributing to backend development in a monorepo environment. Focused on modernizing legacy logic and system architecture.',
+    description: 'While leading automation efforts, I collaborate with the backend team in a monorepo and deliver modernization initiatives that improve architecture, security, and scalability.',
     achievements: [
-      'Spearheaded migration of hardcoded configs to AWS S3 with dedicated centralized APIs.',
-      'Refactored legacy data patterns using efficient Prisma queries and S3 integrations.',
-      'Modernized critical business logic, reducing technical debt and improving API performance.',
-      'Balanced QA leadership with hands-on backend feature development.'
+      'Spearheaded migration of hardcoded configurations to AWS S3 with dedicated APIs for centralized retrieval and real-time updates.',
+      'Replaced legacy data management patterns with Prisma queries and S3 API integrations, improving maintainability and security.',
+      'Refactored critical business logic with senior engineers, reducing technical debt and improving API performance.',
+      'Balanced QA leadership with hands-on backend delivery to raise overall product quality.'
     ],
     techStack: ['TypeScript', 'Node.js', 'Prisma', 'AWS S3', 'MySQL']
   },
@@ -32,14 +32,16 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     company: 'Subbyx',
     location: 'Milan',
     period: 'Nov 2024 – Present',
-    description: 'Architected the company’s entire QA ecosystem from scratch, ensuring high reliability through advanced monitoring and cross-platform testing.',
+    description: 'As Senior Test Automation Engineer, I architected the QA ecosystem from scratch and built an AI-augmented SDLC that automates planning, execution, and failure triage across web and mobile.',
     achievements: [
-      'Designed a comprehensive QA strategy and testing lifecycle for long-term scalability.',
-      'Engineered a unified framework (Playwright + Appium) for seamless web & mobile execution.',
-      'Implemented full-stack coverage: Frontend, Backend/API, Load, and Chaos testing.',
-      'Integrated continuous testing via GitHub Actions and Elasticsearch Synthetic monitoring.'
+      'Designed a full QA strategy with an AI-native stack (Cursor, Atlassian-MCP), reducing manual planning overhead by 40%.',
+      'Implemented Playwright-CLI agent workflows for autonomous triage, root-cause analysis, and Jira bug creation via Atlassian-MCP.',
+      'Engineered a unified cross-platform framework (Playwright + Appium) for web and mobile execution from a single test definition.',
+      'Established full-stack coverage across frontend, backend/API, load, and chaos testing.',
+      'Integrated continuous testing with GitHub Actions and production observability with Elasticsearch Synthetic monitoring.',
+      'Built automated reporting aligned with Storybook to keep Design, Dev, and QA synchronized.'
     ],
-    techStack: ['Playwright', 'Appium', 'WebdriverIO', 'GitHub Actions', 'k6', 'Elasticsearch']
+    techStack: ['Cursor', 'Playwright-CLI', 'Atlassian-MCP', 'TypeScript', 'Node.js', 'Playwright', 'Appium', 'WebdriverIO', 'GitHub Actions', 'Grafana k6', 'Elasticsearch']
   },
   {
     id: 'exp-3',
@@ -47,14 +49,15 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     company: 'Eidosmedia',
     location: 'Milan',
     period: 'Apr 2023 – Nov 2024',
-    description: 'Designed a high-performance framework adopted as the corporate standard. Transitioned to a leadership role managing consultants in an Agile environment.',
+    description: 'Designed and built a high-performance automation framework adopted as the company standard and delivered to external clients. Later led consultants and end-to-end testing in Agile delivery.',
     achievements: [
-      'Engineered a custom Kotlin/Selenium/Cucumber solution replacing legacy licensed tools.',
-      'Integrated Zephyr Enterprise with remote VMs for automated execution and reporting.',
-      'Led migration from JavaScript to Kotlin, utilizing AI to optimize development speed.',
-      'Resolved complex IFrame interaction challenges using native Windows DLL integrations.'
+      'Engineered a custom Kotlin/Selenium/JUnit/Cucumber framework that replaced licensed legacy tools for internal and B2B usage.',
+      'Spearheaded migration of 700+ automated scenarios from JavaScript to Kotlin with AI assistance to accelerate delivery and improve type safety.',
+      'Integrated Zephyr Enterprise with remote VMs via Vortex and batch scripts to automate execution and result upload.',
+      'Solved complex iFrame interaction issues using native Windows DLL integrations.',
+      'Led consultant planning and execution through daily Agile coordination.'
     ],
-    techStack: ['Kotlin', 'Selenium', 'Cucumber', 'JUnit', 'Python', 'Zephyr', 'Gradle']
+    techStack: ['Kotlin', 'Gradle', 'Selenium', 'Cucumber', 'JUnit', 'Python', 'Zephyr', 'GitHub Copilot', 'ChatGPT']
   },
   {
     id: 'exp-4',
@@ -62,14 +65,15 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     company: 'Spindox',
     location: 'Milan',
     period: 'Sep 2019 – Apr 2023',
-    description: 'Core Automation role for high-profile Banking and Automotive clients (Intesa Sanpaolo, Ferrari, SIAE). Developed frameworks for mobile and web apps.',
+    description: 'Grew from Junior Tester to core Automation Engineer for high-profile Banking and Automotive clients, delivering end-to-end frameworks and custom QA tooling across mobile and web.',
     achievements: [
-      'Co-engineered a Java-based Appium framework for Intesa Sanpaolo’s mobile banking apps.',
-      'Built Jenkins pipelines and refactored ALM integration tools via reverse-engineered APIs.',
-      'Executed API Stress Testing (JMeter) and Root Cause Analysis (Kibana).',
-      'Developed custom productivity tools for API checking and automated defect migration.'
+      'Co-engineered a Java/Appium/Cucumber mobile framework using Page Object Pattern for Intesa Sanpaolo Android and iOS banking apps.',
+      'Built Jenkins pipelines and refactored a Java ALM integration utility from v12 to v16 by reverse-engineering APIs with Postman.',
+      'Executed API stress testing with JMeter and used Kibana analysis for root-cause diagnostics during UAT.',
+      'Developed internal tools: Java API pre-checker, Python reporting/data validation scripts, and JavaScript ALM-to-Jira defect migration utility.',
+      'Delivered automation and UAT support for Ferrari, Banca5, and SIAE while mentoring junior apprentices.'
     ],
-    techStack: ['Java', 'Appium', 'Cucumber', 'Katalon', 'JMeter', 'Jenkins', 'Kibana']
+    techStack: ['Java', 'JavaScript', 'Python', 'Groovy', 'Appium', 'Cucumber', 'Selenium', 'Katalon', 'UFT (VB)', 'Jenkins', 'ALM', 'Postman', 'JMeter', 'Kibana', 'Sauce Labs', 'SpiraTest', 'Jira']
   }
 ];
 
@@ -78,69 +82,91 @@ export const SKILLS_DATA: SkillItem[] = [
   { name: 'Playwright', category: 'automation' },
   { name: 'Selenium', category: 'automation' },
   { name: 'Appium', category: 'automation' },
-  { name: 'Cypress', category: 'automation' },
   { name: 'WebdriverIO', category: 'automation' },
   { name: 'Cucumber', category: 'automation' },
-  { name: 'k6 (Load)', category: 'automation' },
+  { name: 'REST Assured', category: 'automation' },
+  { name: 'TestNG', category: 'automation' },
+  { name: 'JMeter', category: 'automation' },
+  { name: 'Grafana k6', category: 'automation' },
+  { name: 'Chaos Testing', category: 'automation' },
   
   // Backend
   { name: 'Node.js', category: 'backend' },
   { name: 'TypeScript', category: 'backend' },
-  { name: 'Prisma ORM', category: 'backend' },
-  { name: 'SQL / MySQL', category: 'backend' },
-  { name: 'REST APIs', category: 'backend' },
+  { name: 'Fastify', category: 'backend' },
+  { name: 'Prisma', category: 'backend' },
+  { name: 'SQL', category: 'backend' },
+  { name: 'Database Management', category: 'backend' },
+  { name: 'RESTful API Development', category: 'backend' },
   
   // Languages
   { name: 'Java', category: 'languages' },
   { name: 'Kotlin', category: 'languages' },
+  { name: 'TypeScript', category: 'languages' },
+  { name: 'C#', category: 'languages' },
   { name: 'Python', category: 'languages' },
   { name: 'JavaScript', category: 'languages' },
   { name: 'Groovy', category: 'languages' },
+  { name: 'Visual Basic', category: 'languages' },
 
   // Tools & DevOps
+  { name: 'Cursor', category: 'tools' },
+  { name: 'Playwright-CLI', category: 'tools' },
+  { name: 'Atlassian-MCP', category: 'tools' },
+  { name: 'Gemini', category: 'tools' },
+  { name: 'Copilot', category: 'tools' },
   { name: 'GitHub Actions', category: 'tools' },
   { name: 'Jenkins', category: 'tools' },
-  { name: 'AWS S3', category: 'tools' },
-  { name: 'Elasticsearch', category: 'tools' },
   { name: 'Docker', category: 'tools' },
+  { name: 'AWS/GCP', category: 'tools' },
+  { name: 'AWS S3', category: 'tools' },
   { name: 'Postman', category: 'tools' },
-  { name: 'Jira / Zephyr', category: 'tools' }
+  { name: 'Elasticsearch', category: 'tools' },
+  { name: 'HP ALM', category: 'tools' },
+  { name: 'SpiraTest', category: 'tools' },
+  { name: 'Zephyr', category: 'tools' },
+  { name: 'Jira', category: 'tools' }
 ];
 
 export const PROJECTS_DATA: ProjectItem[] = [
   {
     id: 'proj-1',
-    title: 'Unified QA Ecosystem',
-    description: 'A monolithic automation framework consolidating Web (Playwright) and Mobile (Appium) testing into a single repository. Features shared utilities, unified reporting via Storybook, and seamless CI/CD integration.',
-    tags: ['TypeScript', 'Playwright', 'Appium', 'GitHub Actions'],
-    category: 'Framework Design'
+    title: 'Agentic Failure Triage Pipeline',
+    description: 'Designed AI-agent workflows that triage Playwright failures, perform root-cause analysis, and open high-context Jira tickets through Atlassian-MCP, significantly reducing manual debugging overhead.',
+    tags: ['Cursor', 'Playwright-CLI', 'Atlassian-MCP', 'Jira'],
+    category: 'AI QA Ops'
   },
   {
     id: 'proj-2',
-    title: 'Legacy Logic Migration',
-    description: 'Backend initiative to move hardcoded system configurations to a dynamic AWS S3 architecture. Included designing centralized APIs and implementing Prisma for efficient data retrieval.',
-    tags: ['Node.js', 'AWS S3', 'Prisma', 'Backend'],
-    category: 'Backend Dev'
+    title: 'Cross-Platform QA Framework',
+    description: 'Engineered a unified automation framework using Playwright and Appium, enabling a single test definition to execute across web and mobile platforms with shared reporting and CI workflows.',
+    tags: ['Playwright', 'Appium', 'WebdriverIO', 'GitHub Actions'],
+    category: 'Framework Design'
   },
   {
     id: 'proj-3',
-    title: 'Enterprise Test Orchestrator',
-    description: 'Custom Kotlin-based solution integrating Zephyr Enterprise with remote VMs. Automates test batch execution and results upload, replacing expensive legacy tooling.',
-    tags: ['Kotlin', 'Selenium', 'Zephyr API', 'Vortex'],
-    category: 'Tooling'
+    title: 'Backend Modernization on Subbyx',
+    description: 'Led migration of hardcoded business configurations to AWS S3 and redesigned access layers with Prisma-powered APIs, improving maintainability, security, and scalability in a monorepo backend.',
+    tags: ['Node.js', 'TypeScript', 'Prisma', 'AWS S3'],
+    category: 'Backend Dev'
   },
   {
     id: 'proj-4',
-    title: 'ALM Integration Utility',
-    description: 'Reverse-engineered HP ALM APIs to build a custom Java synchronization tool. Automates result reporting from Jenkins pipelines to Quality Center, supporting v12 to v16 migration.',
-    tags: ['Java', 'Reverse Engineering', 'REST API', 'Jenkins'],
-    category: 'DevOps'
+    title: 'Enterprise Framework Migration',
+    description: 'Migrated 700+ automation scenarios from JavaScript to Kotlin and operationalized enterprise test orchestration via Zephyr + VM execution, accelerating delivery and reducing tooling costs.',
+    tags: ['Kotlin', 'Selenium', 'Zephyr', 'ChatGPT'],
+    category: 'Tooling'
   }
 ];
 
 export const CERTIFICATIONS = [
   "ISTQB Certified Tester Foundation Level (2022)",
   "CISCO IT Essentials (2018)"
+];
+
+export const LANGUAGES = [
+  "Italian (Native)",
+  "English (Professional - B2)"
 ];
 
 export const SOCIAL_LINKS = [

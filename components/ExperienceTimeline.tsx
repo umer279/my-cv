@@ -19,7 +19,7 @@ const ExperienceTimeline: React.FC = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-textMain">Professional Journey</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-textMain">Work Experience</h2>
           <div className="w-20 h-1 bg-primary mx-auto rounded-full" />
         </motion.div>
 

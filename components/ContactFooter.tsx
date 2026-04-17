@@ -11,7 +11,7 @@ const ContactFooter: React.FC = () => {
         <div>
           <h2 className="text-3xl font-bold text-textMain mb-6">Let's Connect</h2>
           <p className="text-textMuted mb-8 text-lg">
-            Currently open to new opportunities in Backend Development and QA Automation Architecture.
+            Open to opportunities focused on AI-augmented QA architecture, test automation leadership, and backend engineering collaboration.
           </p>
 
           <div className="space-y-6">

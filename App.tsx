@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import SkillsCloud from './components/SkillsCloud';
 import ExperienceTimeline from './components/ExperienceTimeline';
 import ProjectsGallery from './components/ProjectsGallery';
+import ResumeDetails from './components/ResumeDetails';
 import ContactFooter from './components/ContactFooter';
 
 const App: React.FC = () => {
@@ -15,6 +16,7 @@ const App: React.FC = () => {
         <SkillsCloud />
         <ExperienceTimeline />
         <ProjectsGallery />
+        <ResumeDetails />
       </main>
       <ContactFooter />
     </div>

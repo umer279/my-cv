@@ -5,9 +5,9 @@ import { PERSONAL_INFO } from '../constants';
 
 const roles = [
   "Senior Tester Automation",
-  "Backend Developer",
-  "Framework Architect",
-  "CI/CD Specialist"
+  "AI-Augmented QA Engineer",
+  "Agentic Testing Architect",
+  "Backend Collaborator (Node.js)"
 ];
 
 const Hero: React.FC = () => {
@@ -55,7 +55,7 @@ const Hero: React.FC = () => {
         >
           <div className="mb-6 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface border border-slate-700 text-primary text-sm font-mono">
             <Terminal size={14} />
-            <span>Hello, World! I'm Umer.</span>
+            <span>{PERSONAL_INFO.title}</span>
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight text-textMain">
