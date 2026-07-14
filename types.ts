@@ -9,9 +9,11 @@ export interface ExperienceItem {
   techStack: string[];
 }
 
+export type SkillCategory = 'ai-qa' | 'testing' | 'backend' | 'delivery';
+
 export interface SkillItem {
   name: string;
-  category: 'automation' | 'backend' | 'tools' | 'languages';
+  category: SkillCategory;
 }
 
 export interface ProjectItem {
@@ -20,10 +22,18 @@ export interface ProjectItem {
   description: string;
   tags: string[];
   category: string;
+  outcome: string;
+  status: 'production' | 'delivered';
 }
 
-export interface SocialLink {
-  name: string;
-  url: string;
-  icon: string; // Lucide icon name placeholder
+export interface ProofMetric {
+  value: string;
+  label: string;
+}
+
+export interface WorkflowStage {
+  id: string;
+  title: string;
+  description: string;
+  tools: string[];
 }

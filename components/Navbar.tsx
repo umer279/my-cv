@@ -1,10 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Download, Menu, ShieldCheck, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PERSONAL_INFO } from '../constants';
 
 const navItems = [
   { name: 'Home', href: '#home' },
+  { name: 'Quality Loop', href: '#workflow' },
   { name: 'Skills', href: '#skills' },
   { name: 'Experience', href: '#experience' },
   { name: 'Projects', href: '#projects' },
@@ -26,22 +27,22 @@ const Navbar: React.FC = () => {
 
   return (
     <nav 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-background/90 backdrop-blur-md border-b border-slate-800 py-3' : 'bg-transparent py-5'
+      className={`fixed left-0 right-0 top-0 z-50 transition-all duration-300 ${
+        scrolled ? 'border-b border-slate-800 bg-background/90 py-3 backdrop-blur-xl' : 'bg-transparent py-5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 flex justify-between items-center">
         <a href="#" className="text-xl font-bold text-textMain flex items-center gap-2">
-          <span className="w-8 h-8 rounded bg-primary flex items-center justify-center text-background font-mono">
-            {PERSONAL_INFO.name.charAt(0)}
+          <span className="flex h-8 w-8 items-center justify-center rounded border border-primary/30 bg-primary/10 font-mono text-primary">
+            <ShieldCheck size={17} />
           </span>
           <span className="hidden sm:inline-block tracking-tight">
-            {PERSONAL_INFO.name.split(' ')[0]} <span className="text-primary">.dev</span>
+            {PERSONAL_INFO.name.split(' ')[0]} <span className="text-primary">/qa</span>
           </span>
         </a>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden items-center gap-6 lg:flex">
           {navItems.map((item) => (
             <a 
               key={item.name} 
@@ -51,18 +52,21 @@ const Navbar: React.FC = () => {
               {item.name}
             </a>
           ))}
-          {/* <a 
-            href="/cv.pdf" 
-            className="px-4 py-2 text-sm font-bold border border-primary text-primary rounded-md hover:bg-primary hover:text-background transition-all"
+          <a 
+            href="/CV_UMER_SHAHZAD_DAR_8.0.pdf"
+            download="Umer_Shahzad_Dar_Technical_CV.pdf"
+            className="inline-flex items-center gap-2 rounded-md border border-primary/40 px-4 py-2 text-sm font-bold text-primary transition-all hover:bg-primary hover:text-background"
           >
-            Download CV
-          </a> */}
+            <Download size={14} /> CV
+          </a>
         </div>
 
         {/* Mobile Toggle */}
         <button 
-          className="md:hidden text-textMain"
+          className="text-textMain lg:hidden"
           onClick={() => setIsOpen(!isOpen)}
+          aria-label={isOpen ? 'Close navigation' : 'Open navigation'}
+          aria-expanded={isOpen}
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -75,7 +79,7 @@ const Navbar: React.FC = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-surface border-b border-slate-700 overflow-hidden"
+            className="overflow-hidden border-b border-slate-700 bg-surface lg:hidden"
           >
             <div className="flex flex-col p-4 space-y-4">
               {navItems.map((item) => (
@@ -88,13 +92,14 @@ const Navbar: React.FC = () => {
                   {item.name}
                 </a>
               ))}
-               {/* <a 
-                  href="#"
-                  className="text-primary font-bold py-2 block"
+                <a 
+                  href="/CV_UMER_SHAHZAD_DAR_8.0.pdf"
+                  download="Umer_Shahzad_Dar_Technical_CV.pdf"
+                  className="flex items-center gap-2 py-2 font-bold text-primary"
                   onClick={() => setIsOpen(false)}
                 >
-                  Download CV
-                </a> */}
+                  <Download size={15} /> Download technical CV
+                </a>
             </div>
           </motion.div>
         )}

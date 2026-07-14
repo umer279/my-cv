@@ -1,81 +1,54 @@
 import React from 'react';
-import { Mail, Github, Linkedin, MapPin, Phone } from 'lucide-react';
+import { ArrowUpRight, Download, Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
 import { PERSONAL_INFO, SOCIAL_LINKS } from '../constants';
 
 const ContactFooter: React.FC = () => {
   return (
-    <footer id="contact" className="bg-surface border-t border-slate-800 pt-20 pb-10 px-4">
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20">
-        
-        {/* Contact Info */}
+    <footer id="contact" className="border-t border-slate-800 bg-surface/60 px-4 pb-10 pt-20">
+      <div className="qa-panel mx-auto grid max-w-7xl gap-10 rounded-2xl p-7 md:grid-cols-[1.15fr_0.85fr] md:p-12">
         <div>
-          <h2 className="text-3xl font-bold text-textMain mb-6">Let's Connect</h2>
-          <p className="text-textMuted mb-8 text-lg">
-            Open to opportunities focused on AI-augmented QA architecture, test automation leadership, and backend engineering collaboration.
-          </p>
-
-          <div className="space-y-6">
-            <a href={`mailto:${PERSONAL_INFO.email}`} className="flex items-center gap-4 text-slate-300 hover:text-primary transition-colors group">
-              <div className="p-3 bg-slate-800 rounded-lg group-hover:bg-primary/20">
-                <Mail className="text-primary" size={24} />
-              </div>
-              <span className="text-lg">{PERSONAL_INFO.email}</span>
+          <span className="eyebrow">Next quality challenge</span>
+          <h2 className="mt-4 max-w-2xl text-4xl font-extrabold tracking-[-0.04em] text-textMain md:text-5xl">
+            Need a hands-on engineer to raise the quality signal?
+          </h2>
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-textMuted">{PERSONAL_INFO.availability}</p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href={`mailto:${PERSONAL_INFO.email}`} className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3 font-bold text-background transition hover:bg-primaryHover">
+              Start a conversation <ArrowUpRight size={17} />
             </a>
-            
-            <div className="flex items-center gap-4 text-slate-300 group">
-              <div className="p-3 bg-slate-800 rounded-lg">
-                <Phone className="text-primary" size={24} />
-              </div>
-              <span className="text-lg">{PERSONAL_INFO.phone}</span>
-            </div>
-
-            <div className="flex items-center gap-4 text-slate-300 group">
-              <div className="p-3 bg-slate-800 rounded-lg">
-                <MapPin className="text-primary" size={24} />
-              </div>
-              <span className="text-lg">{PERSONAL_INFO.location}</span>
-            </div>
-          </div>
-
-          <div className="flex gap-4 mt-10">
-            <a href={SOCIAL_LINKS.find(l => l.name === 'LinkedIn')?.url || '#'} className="p-3 bg-slate-800 rounded-full hover:bg-primary hover:text-white transition-all hover:-translate-y-1">
-              <Linkedin size={20} />
-            </a>
-            <a href={SOCIAL_LINKS.find(l => l.name === 'GitHub')?.url || '#'} className="p-3 bg-slate-800 rounded-full hover:bg-primary hover:text-white transition-all hover:-translate-y-1">
-              <Github size={20} />
+            <a href="/CV_UMER_SHAHZAD_DAR_8.0.pdf" download="Umer_Shahzad_Dar_Technical_CV.pdf" className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-600 px-6 py-3 font-bold text-textMain transition hover:border-primary hover:text-primary">
+              <Download size={17} /> Technical CV
             </a>
           </div>
         </div>
 
-        {/* Contact Form (Visual Only) */}
-        {/* <form className="bg-background/50 p-8 rounded-2xl border border-slate-700" onSubmit={(e) => e.preventDefault()}>
-          <h3 className="text-xl font-bold text-textMain mb-6">Send a Message</h3>
-          
-          <div className="space-y-4">
-            <div>
-              <label className="block text-sm font-medium text-slate-400 mb-1">Name</label>
-              <input type="text" className="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="John Doe" />
+        <div className="rounded-xl border border-slate-700/70 bg-background/60 p-6">
+          <div className="mb-5 font-mono text-xs font-bold uppercase tracking-[0.16em] text-primary">Contact channels</div>
+          <div className="space-y-5">
+            <a href={`mailto:${PERSONAL_INFO.email}`} className="group flex items-center gap-3 text-slate-300 transition hover:text-primary">
+              <Mail size={18} className="text-primary" /><span className="break-all">{PERSONAL_INFO.email}</span>
+            </a>
+            <a href={`tel:${PERSONAL_INFO.phone.replace(/\s/g, '')}`} className="group flex items-center gap-3 text-slate-300 transition hover:text-primary">
+              <Phone size={18} className="text-primary" /><span>{PERSONAL_INFO.phone}</span>
+            </a>
+            <div className="flex items-center gap-3 text-slate-300">
+              <MapPin size={18} className="text-primary" /><span>{PERSONAL_INFO.location}</span>
             </div>
-            
-            <div>
-              <label className="block text-sm font-medium text-slate-400 mb-1">Email</label>
-              <input type="email" className="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="john@example.com" />
-            </div>
-            
-            <div>
-              <label className="block text-sm font-medium text-slate-400 mb-1">Message</label>
-              <textarea rows={4} className="w-full bg-slate-800/50 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="Tell me about your project..." />
-            </div>
-
-            <button className="w-full bg-primary text-background font-bold py-3 rounded-lg hover:bg-primaryHover transition-colors mt-2">
-              Send Message
-            </button>
           </div>
-        </form> */}
+          <div className="mt-7 flex gap-3 border-t border-slate-700/60 pt-5">
+            <a aria-label="LinkedIn profile" target="_blank" rel="noreferrer" href={SOCIAL_LINKS.find(l => l.name === 'LinkedIn')?.url || '#'} className="rounded-lg border border-slate-700 p-3 text-textMuted transition hover:border-primary hover:text-primary">
+              <Linkedin size={19} />
+            </a>
+            <a aria-label="GitHub profile" target="_blank" rel="noreferrer" href={SOCIAL_LINKS.find(l => l.name === 'GitHub')?.url || '#'} className="rounded-lg border border-slate-700 p-3 text-textMuted transition hover:border-primary hover:text-primary">
+              <Github size={19} />
+            </a>
+          </div>
+        </div>
       </div>
 
-      <div className="text-center text-slate-600 text-sm mt-20 border-t border-slate-800 pt-8">
-        <p>&copy; {new Date().getFullYear()} {PERSONAL_INFO.name}. All rights reserved.</p>
+      <div className="mx-auto mt-10 flex max-w-7xl flex-col justify-between gap-2 border-t border-slate-800 pt-7 text-xs text-slate-600 sm:flex-row">
+        <p>&copy; {new Date().getFullYear()} {PERSONAL_INFO.name}</p>
+        <p className="font-mono">Designed as a quality system · Milan, Italy</p>
       </div>
     </footer>
   );

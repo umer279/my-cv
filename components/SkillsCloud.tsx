@@ -1,30 +1,32 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Bot, Boxes, CloudCog, TestTube2 } from 'lucide-react';
 import { SKILLS_DATA } from '../constants';
 
 const categories = [
-  { id: 'automation', label: 'Testing Excellence' },
-  { id: 'backend', label: 'Backend Development' },
-  { id: 'languages', label: 'Languages' },
-  { id: 'tools', label: 'AI, Infra & Tools' },
+  { id: 'ai-qa', label: 'AI-Augmented QA', description: 'Agentic planning, diagnosis, and SDLC automation.', icon: Bot },
+  { id: 'testing', label: 'Test Engineering', description: 'Cross-layer confidence from UI to resilience.', icon: TestTube2 },
+  { id: 'backend', label: 'Backend Engineering', description: 'Testable services, APIs, and data access.', icon: Boxes },
+  { id: 'delivery', label: 'Delivery & Signals', description: 'Continuous testing and production feedback.', icon: CloudCog },
 ];
 
 const SkillsCloud: React.FC = () => {
   return (
-    <section id="skills" className="py-20 px-4 bg-surface/50">
-      <div className="max-w-6xl mx-auto">
+    <section id="skills" className="border-y border-slate-800/80 bg-surface/35 px-4 py-20 md:py-28">
+      <div className="mx-auto max-w-7xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="mb-12 max-w-3xl"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 text-textMain">Knowledge Domains</h2>
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full" />
+          <span className="eyebrow">Capability matrix</span>
+          <h2 className="section-title">Deep quality expertise. Broad engineering range.</h2>
+          <p className="section-copy mt-5">A hands-on stack for designing tests, building systems, shipping continuously, and turning failures into useful engineering signals.</p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {categories.map((cat, catIndex) => (
             <motion.div
               key={cat.id}
@@ -32,17 +34,20 @@ const SkillsCloud: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: catIndex * 0.1, duration: 0.5 }}
-              className="bg-background border border-slate-700 rounded-xl p-6 hover:border-primary/50 transition-colors"
+              className="qa-panel rounded-xl p-6 transition hover:-translate-y-1 hover:border-primary/35 md:p-7"
             >
-              <h3 className="text-xl font-bold text-primary mb-6 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-primary" />
-                {cat.label}
-              </h3>
+              <div className="mb-6 flex items-start gap-4">
+                <div className="rounded-lg border border-primary/25 bg-primary/10 p-3 text-primary"><cat.icon size={20} /></div>
+                <div>
+                  <h3 className="text-xl font-bold text-textMain">{cat.label}</h3>
+                  <p className="mt-1 text-sm text-textMuted">{cat.description}</p>
+                </div>
+              </div>
               <div className="flex flex-wrap gap-2">
-                {SKILLS_DATA.filter(skill => skill.category === cat.id).map((skill, i) => (
+                {SKILLS_DATA.filter(skill => skill.category === cat.id).map((skill) => (
                   <span
                     key={skill.name}
-                    className="px-3 py-1.5 text-sm bg-slate-800 text-slate-300 rounded-md border border-slate-700 hover:bg-slate-700 hover:text-white transition-colors cursor-default"
+                    className="cursor-default rounded-md border border-slate-700/80 bg-background/70 px-3 py-1.5 font-mono text-xs text-slate-300 transition-colors hover:border-primary/40 hover:text-primary"
                   >
                     {skill.name}
                   </span>

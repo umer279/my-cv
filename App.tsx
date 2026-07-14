@@ -1,6 +1,7 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import QualityWorkflow from './components/QualityWorkflow';
 import SkillsCloud from './components/SkillsCloud';
 import ExperienceTimeline from './components/ExperienceTimeline';
 import ProjectsGallery from './components/ProjectsGallery';
@@ -13,6 +14,7 @@ const App: React.FC = () => {
       <Navbar />
       <main>
         <Hero />
+        <QualityWorkflow />
         <SkillsCloud />
         <ExperienceTimeline />
         <ProjectsGallery />
